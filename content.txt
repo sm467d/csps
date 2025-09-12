@@ -1,0 +1,235 @@
+Prompt
+
+I want to design a management/simulation game called CSP Sim (Cloud Service Provider Simulator). The concept is that the player runs a cloud provider, building and operating data centers globally while competing with AI-driven competitors. The simulation is meant to be minimal and abstract: web-based, mostly 2D, grid and table-driven UI, with clean dashboards instead of heavy graphics. Think of it as an executive strategy sim with drill-down capability rather than a visual city-builder.
+
+Core Experience:
+
+The player starts with a budget and chooses a scenario (e.g., sandbox, tycoon, efficiency challenge, AI boom).
+
+The game runs on a global timeline where demand for compute, GPU, and storage evolves by region.
+
+Players build data centers, choose design archetypes, allocate budgets (CAPEX, OPEX, R&D), and set pricing.
+
+R&D unlocks improvements: some apply to existing hardware (retrofits), some to new DC designs, some to future hardware generations. Timing matters because sometimes it’s optimal to decommission racks or entire DCs and replace them with new-generation hardware.
+
+Players balance trade-offs: efficiency vs. SLA risk, CAPEX growth vs. OPEX stability, short-term vs. long-term.
+
+Competitors operate under archetypes (GPU-heavy, storage-first, colo landlord, balanced, R&D-heavy, edge).
+
+Events occur: GPU booms and busts, supply shortages, carbon taxes, outages. Players must respond strategically.
+
+Player Views (UX):
+
+Initialization / New Game Setup
+
+Pick scenario type, starting budget split, starting region(s), competitor landscape, initial research visibility, options like tick speed and difficulty.
+
+Global Tab (Executive Dashboard)
+
+Company KPI dashboard: revenue, market share, SLA reputation, carbon footprint.
+
+Finance overview: cash, budget allocation, runway.
+
+Global demand heatmap: grid of regions with demand growth by type.
+
+Fleet summary: global MW capacity, utilization, PUE, SLA.
+
+Competitor leaderboard: revenue and positioning.
+
+Event feed: market shifts, regulatory changes, incidents.
+
+Regional/DC Portfolio Tab
+
+Regions list: demand mix, power price, carbon intensity, regulation.
+
+Region overview: revenue, capacity, outages, carbon, reputation.
+
+DC list: table with MW cap, utilization, SLA, colo slots, alarms.
+
+DC detail: panels for capacity, power, cooling, incidents, queues.
+
+DC design phase: player chooses size, cooling, redundancy, specialization, colo slots. Outputs build cost, cost/MW, baseline PUE/SLA.
+
+Decom planner: ranks replacement options by payback, downtime, SLA risk.
+
+Build/maintenance queues: builds, retrofits, decoms with Gantt-like timeline.
+
+Research Tab
+
+Tracks: existing hardware upgrades, future DC design, future hardware generations.
+
+Tree view of research nodes with states (locked/running/complete).
+
+Queue & budgets: R&D spend, parallel slots, ETAs.
+
+ROI panel: payback vs. “do nothing,” sensitivity to demand and power prices.
+
+Time windows: advisories (e.g., “Gen6 arrives in 18 months”).
+
+Audit log of research completions.
+
+Finance Tab
+
+Overview: cash, ARR/MRR, margin, runway.
+
+Statements: P&L, cashflow, CAPEX roll-forward, asset age ladder.
+
+Budgets: sliders for CAPEX/OPEX/R&D.
+
+Pricing: per SKU and region, with elasticity hints and competitor bands.
+
+Investment planner: builds, retrofits, research projects with ROI metrics.
+
+Risk & carbon: exposure to power price, carbon tax, supply delays, with hedging options.
+
+Gameplay Goals:
+
+Survive without going bankrupt.
+
+Grow revenue and capacity to capture demand.
+
+Optimize efficiency and margin while meeting SLA contracts.
+
+Specialize (GPU-first, storage-first, balanced, colo landlord) and outcompete rivals.
+
+Win conditions vary by mode: most revenue, best efficiency, highest reputation, or scenario survival.
+
+Player Reward Loop:
+
+Smart CAPEX/OPEX/R&D allocation → stronger DC portfolio → higher efficiency and reliability → better SLA compliance and reputation → more demand captured → more revenue → reinvestment options.
+
+Strategic decom/rebuild decisions timed to research unlocks are a key element.
+
+The simulation is modular and compartmentalized: a player can engage at a high executive level (KPIs, finance, global strategy) or drill down into technical decisions (DC design, decom planning, incident response).
+
+Your task: treat this as a fully designed simulation concept. Assume minimal visual complexity (2D, grids, tables, dashboards). Focus on strategy depth, economic/technical trade-offs, and emergent complexity from modular systems.
+
+
+- domains
+	- 1 - ux domain
+		- 1.1 - initialization
+		  collapsed:: true
+			- 1.1.1 - timeline types
+			  collapsed:: true
+				- sandbox (no theme)
+				- tycoon (revenue victory)
+				- efficiency challenge (scale and performance challenge)
+				- ai boom (revenue victory, predictable demand boom)
+			- 1.1.2 - starting budget
+			- 1.1.3 - region size / geographical location
+			- 1.1.4 - competitor landscape
+			  collapsed:: true
+				- number of competitors
+				- competitor archetypes
+				- competitor budget & difficulty
+			- 1.1.5 - starting research visibility
+			- 1.1.6 - options
+			  collapsed:: true
+				- tick speed
+				- difficulty scaling
+		- 1.2 - global tab
+		  collapsed:: true
+			- 1.2.1 - company kpi dashboard & rank
+			  collapsed:: true
+				- total cores (global and by type)
+				- monthly / annual revenue (global and by type)
+				- profit margin (monthly & annual profit) (global and by type)
+				- market share (global and by type)
+				- reputation / SLA score
+				- carbon footprint
+			- 1.2.2 - finance overview
+			  collapsed:: true
+				- cash on hand
+				- budget allocation
+				- burn rate / runway estimate
+			- 1.2.3 - demand heatmap (global)
+			  collapsed:: true
+				- world map grid (regions are cells, clicking expands regional demand view)
+					- regional demand view
+						- clicking each grid shows its regional demand by type & growth rates
+			- 1.2.4 - fleet summary
+			  collapsed:: true
+				- datacenters (global, by region, design, etc.)
+				- MW capacity (global, by region, design, etc.)
+				- utilization % (global, by region, design, etc.)
+				- PUE (global, by region, design, etc.)
+				- carbon (global, by region, design, etc.)
+				- SLA (global, by region, design, etc.)
+			- 1.2.5 - competitor leaderboard
+			  collapsed:: true
+				- competitor metrics
+			- 1.2.6 - event feed
+			  collapsed:: true
+				- market shifts
+				- analysis results
+				- regulatory changes
+				- global / competitor incidents
+		- 1.3 - regional / dc portfolio tab
+		  collapsed:: true
+			- **1.3.1 – regions list**
+				- cards: demand mix, power price, carbon intensity, regulation flag
+				- actions: enter/exit region, set regional pricing
+			- **1.3.2 – region overview**
+				- KPIs: served demand %, revenue by SKU, outages, carbon, reputation
+				- capacity: MW, racks, network egress headroom
+				- actions: start build, expand power, buy transit
+			- **1.3.3 – dc list (in region)**
+				- table: DC name, design type, MW cap, PUE, util%, SLA, colo slots, alarms
+				- actions: open DC, queue maintenance, toggle colo intake
+			- **1.3.4 – dc detail**
+				- panels: capacity (vcpu/gpu/storage), power/cooling headroom, incidents, build/repair queues
+				- actions: procure hardware, deploy, throttle/evict, failover, price overrides
+			- **1.3.5 – dc design phase (modal)**
+				- inputs: size class, cooling, redundancy, specialization, colo slots
+				- outputs shown: build cost, cost/MW, build time, baseline PUE/SLA, OPEX/MW
+				- action: confirm blueprint → enters global build queue
+			- **1.3.6 – decom planner**
+				- ranked list: payback, margin delta, downtime, SLA risk, scrap/resale value
+				- actions: schedule decom, replace with blueprint X, defer
+			- **1.3.7 – build/maintenance queues**
+				- Gantt: builds, retrofits, decoms
+				- actions: reprioritize, pause, cancel (penalties shown)
+		- 1.4 - research tab
+		  collapsed:: true
+			- **1.4.1 – tracks**
+				- existing hardware upgrades (firmware, schedulers, thermal mgmt)
+				- future dc design (density, cooling tech, redundancy)
+				- future hardware gens (CPU/GPU/storage, SMT/MIG features)
+			- **1.4.2 – tree view**
+				- nodes: cost, time, prereqs, scope (retroactive vs new-only), effect deltas
+				- states: locked / researchable / running / complete
+			- **1.4.3 – queue & budgets**
+				- parallel slots, R&D spend slider, ETA with uncertainty band
+				- actions: start, reorder, boost funding, pause
+			- **1.4.4 – ROI panel**
+				- per node: NPV, payback vs “do nothing”, sensitivity (power price, demand)
+				- batch compare: “upgrade now” vs “wait for next gen”
+			- **1.4.5 – time windows**
+				- advisories: “Gen6 in 18 months → consider delaying Gen5 retrofits”
+			- **1.4.6 – audit**
+				- changelog of effects applied, scope (which DCs/hardware got upgrades)
+		- 1.5 - finance tab
+		  collapsed:: true
+			- **1.5.1 – overview**
+				- cash, ARRR/MRR, margin, runway, debt headroom
+			- **1.5.2 – statements**
+				- P&L (rev by SKU, OPEX buckets), cashflow, CAPEX roll-forward, asset age ladder
+			- **1.5.3 – budgets**
+				- sliders: CAPEX / OPEX / R&D
+				- presets: aggressive growth, balanced, efficiency first
+				- action: apply globally or per-region override
+			- **1.5.4 – pricing**
+				- vCPU/GPU/storage/egress price book by region
+				- elasticity hints and competitor band
+				- action: publish new rates, schedule phase-in
+			- **1.5.5 – investment planner**
+				- candidates: builds, retrofits, decom+replace, research
+				- table: capex, opex Δ, rev Δ, payback, IRR, SLA risk
+				- action: commit to queue
+			- **1.5.6 – risk & carbon**
+				- exposures: power price, carbon tax, supply delays
+				- hedges: PPAs, futures, inventories
+				- carbon dashboard: kgCO₂e/kWh, offsets, targets
+	- core domain (backend sim)
+	- technical domain (implementation)
+-
