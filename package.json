@@ -1,0 +1,31 @@
+{
+  "name": "csp-sim",
+  "version": "1.0.0",
+  "description": "Cloud Service Provider Simulation Game",
+  "main": "test-game.js",
+  "type": "module",
+  "scripts": {
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest --watch",
+    "test:unit": "vitest run core/tests/unit",
+    "test:integration": "vitest run core/tests/integration",
+    "test:sim": "tsx core/tests/test.ts full",
+    "test:sim:quick": "tsx core/tests/test.ts quick",
+    "build": "tsc",
+    "dev": "tsx --watch core/tests/test.ts"
+  },
+  "dependencies": {
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^9.0.0",
+    "@vitest/ui": "^3.2.4",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^3.2.4"
+  }
+}

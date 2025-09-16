@@ -1,11 +1,17 @@
 import { BaseAction, ActionType, ActionCategory } from './base';
 import { GeographicalRegion } from '../initialization';
 import { CoolingType, RedundancyLevel, NetworkTier } from '../gamestate/datacenter';
+import { FormFactorType } from '../gamestate/form-factors';
 
 // === BUILD DATACENTER ===
 export interface BuildDatacenterParams {
   name: string;
   region: GeographicalRegion;
+  
+  // Form factor and placement
+  formFactor?: FormFactorType;
+  generation?: number;
+  gridPosition?: { x: number; y: number };
   
   // Infrastructure specs
   power: {
@@ -35,6 +41,13 @@ export interface BuildDatacenterAction extends BaseAction {
   type: ActionType.BUILD_DATACENTER;
   category: ActionCategory.CONSTRUCTION;
   params: BuildDatacenterParams;
+  
+  // Also allow direct properties for backward compatibility
+  name?: string;
+  region?: string;
+  formFactor?: FormFactorType;
+  generation?: number;
+  gridPosition?: { x: number; y: number };
 }
 
 // === RETROFIT DATACENTER ===

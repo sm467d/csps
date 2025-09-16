@@ -5,6 +5,11 @@ import { ResearchState } from './research';
 import { Competitor } from './competitor';
 import { GlobalMarket } from './global-market';
 
+export interface GridState {
+  occupied: boolean[][];
+  datacenterIds: (string | null)[][];
+}
+
 export interface GameState {
   // Core tracking
   currentTick: number;
@@ -16,7 +21,11 @@ export interface GameState {
   // Player state
   player: Company;
   datacenters: DataCenter[];
+  racks?: any[]; // Track deployed rack objects
   research: ResearchState;
+  
+  // Grid states per region
+  regionGrids?: Map<string, GridState>;
   
   // Market state
   globalMarket: GlobalMarket;

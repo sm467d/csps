@@ -1,0 +1,387 @@
+{
+  "config": {
+    "name": "balanced_test",
+    "description": "Testing Balanced Approach strategy",
+    "initialization": {
+      "timelineType": "sandbox",
+      "startingBudget": 10000000,
+      "regionSize": 1,
+      "enabledRegions": [
+        {
+          "region": "north_america",
+          "size": 1,
+          "enabled": true
+        },
+        {
+          "region": "europe",
+          "size": 0.8,
+          "enabled": true
+        },
+        {
+          "region": "asia_pacific",
+          "size": 1.2,
+          "enabled": true
+        }
+      ],
+      "startingRegion": "north_america",
+      "competitorLandscape": {
+        "count": 3,
+        "competitors": []
+      },
+      "options": {
+        "tickSpeed": 1,
+        "difficultyScaling": 0.5,
+        "pauseOnEvents": false,
+        "autoSave": false,
+        "weights": {
+          "demandVolatility": 0.3,
+          "powerPriceVolatility": 0.2,
+          "researchSpeed": 1,
+          "eventFrequency": 0.4,
+          "competitorAggressiveness": 0.5,
+          "carbonRegulationStrictness": 0.3,
+          "supplyChainStability": 0.7
+        }
+      }
+    },
+    "strategy": {
+      "name": "Balanced Approach",
+      "aggressiveness": 0.6,
+      "pricingStrategy": "competitive",
+      "researchPriority": "balanced",
+      "expansionStrategy": "opportunistic",
+      "budgetAllocation": {
+        "infrastructure": 35,
+        "operations": 30,
+        "research": 25,
+        "marketing": 10
+      }
+    },
+    "maxTicks": 360,
+    "ticksPerMonth": 30,
+    "logInterval": 30,
+    "outputDir": "/Users/morotioyeyemi/csps/runners/runner-results",
+    "fastMode": true
+  },
+  "summary": {
+    "totalTicks": 360,
+    "executionTime": 360,
+    "finalCash": 6291649.123668981,
+    "totalRevenue": 160943.99999999997,
+    "totalOpex": 600000
+  },
+  "metrics": [
+    {
+      "tick": 30,
+      "gameTime": {
+        "months": 1,
+        "years": 0
+      },
+      "cash": 8252083.333333333,
+      "revenue": 0,
+      "profit": -247916.66666666666,
+      "opex": 0,
+      "capex": 247916.66666666666,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 6,
+      "warnings": [
+        "Missing significant market demand"
+      ]
+    },
+    {
+      "tick": 60,
+      "gameTime": {
+        "months": 2,
+        "years": 0
+      },
+      "cash": 7428897.569444444,
+      "revenue": 0,
+      "profit": -223185.76388888888,
+      "opex": 0,
+      "capex": 223185.76388888888,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 12,
+      "warnings": [
+        "Missing significant market demand"
+      ]
+    },
+    {
+      "tick": 90,
+      "gameTime": {
+        "months": 3,
+        "years": 0
+      },
+      "cash": 6391649.123668981,
+      "revenue": 16094.4,
+      "profit": -237248.44577546293,
+      "opex": 60000,
+      "capex": 193342.84577546292,
+      "datacenterCount": 1,
+      "totalCapacity": {
+        "vcpu": 432,
+        "gpu": 32,
+        "storage": 1440
+      },
+      "marketShare": 0,
+      "utilizationPercent": 69.99999999999999,
+      "powerCost": 2525.6448000000005,
+      "researchCompleted": 0,
+      "actionsQueued": 17,
+      "warnings": [
+        "Missing significant market demand"
+      ]
+    },
+    {
+      "tick": 120,
+      "gameTime": {
+        "months": 4,
+        "years": 0
+      },
+      "cash": 6291649.123668981,
+      "revenue": 16094.4,
+      "profit": -227412.0327736786,
+      "opex": 60000,
+      "capex": 183506.4327736786,
+      "datacenterCount": 1,
+      "totalCapacity": {
+        "vcpu": 432,
+        "gpu": 32,
+        "storage": 1440
+      },
+      "marketShare": 0,
+      "utilizationPercent": 69.99999999999999,
+      "powerCost": 2525.6448000000005,
+      "researchCompleted": 0,
+      "actionsQueued": 33,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 150,
+      "gameTime": {
+        "months": 5,
+        "years": 0
+      },
+      "cash": 6291649.123668981,
+      "revenue": 16094.4,
+      "profit": -227412.0327736786,
+      "opex": 60000,
+      "capex": 183506.4327736786,
+      "datacenterCount": 1,
+      "totalCapacity": {
+        "vcpu": 432,
+        "gpu": 32,
+        "storage": 1440
+      },
+      "marketShare": 0,
+      "utilizationPercent": 69.99999999999999,
+      "powerCost": 2525.6448000000005,
+      "researchCompleted": 0,
+      "actionsQueued": 51,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 180,
+      "gameTime": {
+        "months": 6,
+        "years": 0
+      },
+      "cash": 6291649.123668981,
+      "revenue": 16094.4,
+      "profit": -227412.0327736786,
+      "opex": 60000,
+      "capex": 183506.4327736786,
+      "datacenterCount": 1,
+      "totalCapacity": {
+        "vcpu": 432,
+        "gpu": 32,
+        "storage": 1440
+      },
+      "marketShare": 0,
+      "utilizationPercent": 69.99999999999999,
+      "powerCost": 2525.6448000000005,
+      "researchCompleted": 0,
+      "actionsQueued": 69,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 210,
+      "gameTime": {
+        "months": 7,
+        "years": 0
+      },
+      "cash": 6291649.123668981,
+      "revenue": 16094.4,
+      "profit": -227412.0327736786,
+      "opex": 60000,
+      "capex": 183506.4327736786,
+      "datacenterCount": 1,
+      "totalCapacity": {
+        "vcpu": 432,
+        "gpu": 32,
+        "storage": 1440
+      },
+      "marketShare": 0,
+      "utilizationPercent": 69.99999999999999,
+      "powerCost": 2525.6448000000005,
+      "researchCompleted": 0,
+      "actionsQueued": 87,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 240,
+      "gameTime": {
+        "months": 8,
+        "years": 0
+      },
+      "cash": 6291649.123668981,
+      "revenue": 16094.4,
+      "profit": -227412.0327736786,
+      "opex": 60000,
+      "capex": 183506.4327736786,
+      "datacenterCount": 1,
+      "totalCapacity": {
+        "vcpu": 432,
+        "gpu": 32,
+        "storage": 1440
+      },
+      "marketShare": 0,
+      "utilizationPercent": 69.99999999999999,
+      "powerCost": 2525.6448000000005,
+      "researchCompleted": 0,
+      "actionsQueued": 105,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 270,
+      "gameTime": {
+        "months": 9,
+        "years": 0
+      },
+      "cash": 6291649.123668981,
+      "revenue": 16094.4,
+      "profit": -227412.0327736786,
+      "opex": 60000,
+      "capex": 183506.4327736786,
+      "datacenterCount": 1,
+      "totalCapacity": {
+        "vcpu": 432,
+        "gpu": 32,
+        "storage": 1440
+      },
+      "marketShare": 0,
+      "utilizationPercent": 69.99999999999999,
+      "powerCost": 2525.6448000000005,
+      "researchCompleted": 0,
+      "actionsQueued": 123,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 300,
+      "gameTime": {
+        "months": 10,
+        "years": 0
+      },
+      "cash": 6291649.123668981,
+      "revenue": 16094.4,
+      "profit": -227412.0327736786,
+      "opex": 60000,
+      "capex": 183506.4327736786,
+      "datacenterCount": 1,
+      "totalCapacity": {
+        "vcpu": 432,
+        "gpu": 32,
+        "storage": 1440
+      },
+      "marketShare": 0,
+      "utilizationPercent": 69.99999999999999,
+      "powerCost": 2525.6448000000005,
+      "researchCompleted": 0,
+      "actionsQueued": 141,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 330,
+      "gameTime": {
+        "months": 11,
+        "years": 0
+      },
+      "cash": 6291649.123668981,
+      "revenue": 16094.4,
+      "profit": -227412.0327736786,
+      "opex": 60000,
+      "capex": 183506.4327736786,
+      "datacenterCount": 1,
+      "totalCapacity": {
+        "vcpu": 432,
+        "gpu": 32,
+        "storage": 1440
+      },
+      "marketShare": 0,
+      "utilizationPercent": 69.99999999999999,
+      "powerCost": 2525.6448000000005,
+      "researchCompleted": 0,
+      "actionsQueued": 159,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 360,
+      "gameTime": {
+        "months": 0,
+        "years": 1
+      },
+      "cash": 6291649.123668981,
+      "revenue": 16094.4,
+      "profit": -227412.0327736786,
+      "opex": 60000,
+      "capex": 183506.4327736786,
+      "datacenterCount": 1,
+      "totalCapacity": {
+        "vcpu": 432,
+        "gpu": 32,
+        "storage": 1440
+      },
+      "marketShare": 0,
+      "utilizationPercent": 69.99999999999999,
+      "powerCost": 2525.6448000000005,
+      "researchCompleted": 0,
+      "actionsQueued": 177,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    }
+  ]
+}

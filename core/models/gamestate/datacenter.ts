@@ -1,5 +1,5 @@
 import { GeographicalRegion } from '../initialization';
-
+import { FormFactorType } from './form-factors';
 
 export enum DCStatus {
   PLANNING = 'planning',
@@ -36,6 +36,12 @@ export interface DataCenter {
   name: string;
   region: GeographicalRegion;
   status: DCStatus;
+  
+  // Form factor and grid placement
+  formFactor?: FormFactorType;
+  generation?: number;
+  gridPosition?: { x: number; y: number };
+  footprint?: { width: number; height: number };
   
   // Power infrastructure
   power: {

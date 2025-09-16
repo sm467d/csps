@@ -18,6 +18,14 @@ export interface RegionalMarket {
     storage: number;
   };
   
+  // Player pricing (if set)
+  pricing?: {
+    vcpuPrice: number;
+    gpuPrice: number;
+    storagePrice: number;
+    egressPrice: number;
+  };
+  
   // Market conditions
   powerPrice: number; // $/kWh
   carbonIntensity: number; // gCO2/kWh

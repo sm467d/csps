@@ -1,0 +1,158 @@
+{
+  "config": {
+    "name": "balanced_test",
+    "description": "Testing Balanced Approach strategy",
+    "initialization": {
+      "timelineType": "sandbox",
+      "startingBudget": 10000000,
+      "regionSize": 1,
+      "enabledRegions": [
+        {
+          "region": "north_america",
+          "size": 1,
+          "enabled": true
+        },
+        {
+          "region": "europe",
+          "size": 0.8,
+          "enabled": true
+        },
+        {
+          "region": "asia_pacific",
+          "size": 1.2,
+          "enabled": true
+        }
+      ],
+      "startingRegion": "north_america",
+      "competitorLandscape": {
+        "count": 3,
+        "competitors": []
+      },
+      "options": {
+        "tickSpeed": 1,
+        "difficultyScaling": 0.5,
+        "pauseOnEvents": false,
+        "autoSave": false,
+        "weights": {
+          "demandVolatility": 0.3,
+          "powerPriceVolatility": 0.2,
+          "researchSpeed": 1,
+          "eventFrequency": 0.4,
+          "competitorAggressiveness": 0.5,
+          "carbonRegulationStrictness": 0.3,
+          "supplyChainStability": 0.7
+        }
+      }
+    },
+    "strategy": {
+      "name": "Balanced Approach",
+      "aggressiveness": 0.6,
+      "pricingStrategy": "competitive",
+      "researchPriority": "balanced",
+      "expansionStrategy": "opportunistic",
+      "budgetAllocation": {
+        "infrastructure": 35,
+        "operations": 30,
+        "research": 25,
+        "marketing": 10
+      }
+    },
+    "maxTicks": 180,
+    "ticksPerMonth": 30,
+    "logInterval": 30,
+    "outputDir": "/Users/morotioyeyemi/csps/runners/runner-results",
+    "fastMode": true
+  },
+  "summary": {
+    "totalTicks": 90,
+    "executionTime": 100,
+    "gameOverReason": "Bankruptcy",
+    "finalCash": -99493.3087384259,
+    "totalRevenue": 0,
+    "totalOpex": 180000
+  },
+  "metrics": [
+    {
+      "tick": 30,
+      "gameTime": {
+        "months": 1,
+        "years": 0
+      },
+      "cash": 485416.6666666667,
+      "revenue": 0,
+      "profit": -14583.333333333334,
+      "opex": 0,
+      "capex": 14583.333333333334,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 8,
+      "warnings": [
+        "Low cash reserves",
+        "Missing significant market demand"
+      ]
+    },
+    {
+      "tick": 60,
+      "gameTime": {
+        "months": 2,
+        "years": 0
+      },
+      "cash": 82925.34722222225,
+      "revenue": 0,
+      "profit": -2491.319444444445,
+      "opex": 0,
+      "capex": 2491.319444444445,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 12,
+      "warnings": [
+        "Low cash reserves",
+        "Missing significant market demand"
+      ]
+    },
+    {
+      "tick": 90,
+      "gameTime": {
+        "months": 3,
+        "years": 0
+      },
+      "cash": -99493.3087384259,
+      "revenue": 0,
+      "profit": -182418.65596064815,
+      "opex": 180000,
+      "capex": 2418.6559606481487,
+      "datacenterCount": 3,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 9,
+      "warnings": [
+        "Low cash reserves",
+        "Only 0 months of runway remaining",
+        "Missing significant market demand"
+      ]
+    }
+  ]
+}

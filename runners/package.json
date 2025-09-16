@@ -1,0 +1,23 @@
+{
+  "name": "csps-runners",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Automated simulation runners for CSP game testing",
+  "scripts": {
+    "run": "tsx runSimulations.ts",
+    "run:fast": "tsx runSimulations.ts --fast",
+    "run:aggressive": "tsx runSingle.ts aggressive",
+    "run:conservative": "tsx runSingle.ts conservative",
+    "run:balanced": "tsx runSingle.ts balanced",
+    "analyze": "tsx analyzeResults.ts",
+    "clean": "rm -rf runner-results"
+  },
+  "dependencies": {
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}

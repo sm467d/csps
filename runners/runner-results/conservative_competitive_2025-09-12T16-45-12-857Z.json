@@ -1,0 +1,3185 @@
+{
+  "config": {
+    "name": "conservative_competitive",
+    "description": "Conservative Profit in Highly competitive market",
+    "initialization": {
+      "timelineType": "sandbox",
+      "startingBudget": 8000000,
+      "regionSize": 1,
+      "enabledRegions": [
+        {
+          "region": "north_america",
+          "size": 1,
+          "enabled": true
+        }
+      ],
+      "startingRegion": "north_america",
+      "competitorLandscape": {
+        "count": 4,
+        "competitors": []
+      },
+      "options": {
+        "tickSpeed": 1,
+        "difficultyScaling": 0.5,
+        "pauseOnEvents": false,
+        "autoSave": false,
+        "weights": {
+          "demandVolatility": 0.4,
+          "powerPriceVolatility": 0.3,
+          "researchSpeed": 1,
+          "eventFrequency": 0.5,
+          "competitorAggressiveness": 0.9,
+          "carbonRegulationStrictness": 0.3,
+          "supplyChainStability": 0.7
+        }
+      }
+    },
+    "strategy": {
+      "name": "Conservative Profit",
+      "aggressiveness": 0.3,
+      "pricingStrategy": "premium",
+      "researchPriority": "efficiency",
+      "expansionStrategy": "conservative",
+      "budgetAllocation": {
+        "infrastructure": 25,
+        "operations": 40,
+        "research": 25,
+        "marketing": 10
+      }
+    },
+    "maxTicks": 3600,
+    "ticksPerMonth": 30,
+    "logInterval": 30,
+    "outputDir": "/Users/morotioyeyemi/csps/runners/runner-results",
+    "fastMode": true
+  },
+  "summary": {
+    "totalTicks": 3600,
+    "executionTime": 7631,
+    "finalCash": 5778187.391493055,
+    "totalRevenue": 0,
+    "totalOpex": 0
+  },
+  "metrics": [
+    {
+      "tick": 30,
+      "gameTime": {
+        "months": 1,
+        "years": 0
+      },
+      "cash": 7343750,
+      "revenue": 0,
+      "profit": -156250,
+      "opex": 0,
+      "capex": 156250,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 5,
+      "warnings": [
+        "Missing significant market demand"
+      ]
+    },
+    {
+      "tick": 60,
+      "gameTime": {
+        "months": 2,
+        "years": 0
+      },
+      "cash": 6603255.208333333,
+      "revenue": 0,
+      "profit": -140494.79166666666,
+      "opex": 0,
+      "capex": 140494.79166666666,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 11,
+      "warnings": [
+        "Missing significant market demand"
+      ]
+    },
+    {
+      "tick": 90,
+      "gameTime": {
+        "months": 3,
+        "years": 0
+      },
+      "cash": 5878187.391493055,
+      "revenue": 0,
+      "profit": -125067.81684027777,
+      "opex": 0,
+      "capex": 125067.81684027777,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 17,
+      "warnings": [
+        "Missing significant market demand"
+      ]
+    },
+    {
+      "tick": 120,
+      "gameTime": {
+        "months": 4,
+        "years": 0
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 23,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 150,
+      "gameTime": {
+        "months": 5,
+        "years": 0
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 29,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 180,
+      "gameTime": {
+        "months": 6,
+        "years": 0
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 35,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 210,
+      "gameTime": {
+        "months": 7,
+        "years": 0
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 42,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 240,
+      "gameTime": {
+        "months": 8,
+        "years": 0
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 48,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 270,
+      "gameTime": {
+        "months": 9,
+        "years": 0
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 54,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 300,
+      "gameTime": {
+        "months": 10,
+        "years": 0
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 60,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 330,
+      "gameTime": {
+        "months": 11,
+        "years": 0
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 66,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 360,
+      "gameTime": {
+        "months": 0,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 72,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 390,
+      "gameTime": {
+        "months": 1,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 79,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 420,
+      "gameTime": {
+        "months": 2,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 85,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 450,
+      "gameTime": {
+        "months": 3,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 91,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 480,
+      "gameTime": {
+        "months": 4,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 97,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 510,
+      "gameTime": {
+        "months": 5,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 103,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 540,
+      "gameTime": {
+        "months": 6,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 109,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 570,
+      "gameTime": {
+        "months": 7,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 116,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 600,
+      "gameTime": {
+        "months": 8,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 122,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 630,
+      "gameTime": {
+        "months": 9,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 128,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 660,
+      "gameTime": {
+        "months": 10,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 134,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 690,
+      "gameTime": {
+        "months": 11,
+        "years": 1
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 140,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 720,
+      "gameTime": {
+        "months": 0,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 146,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 750,
+      "gameTime": {
+        "months": 1,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 153,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 780,
+      "gameTime": {
+        "months": 2,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 159,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 810,
+      "gameTime": {
+        "months": 3,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 165,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 840,
+      "gameTime": {
+        "months": 4,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 171,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 870,
+      "gameTime": {
+        "months": 5,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 177,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 900,
+      "gameTime": {
+        "months": 6,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 183,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 930,
+      "gameTime": {
+        "months": 7,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 190,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 960,
+      "gameTime": {
+        "months": 8,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 196,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 990,
+      "gameTime": {
+        "months": 9,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 202,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1020,
+      "gameTime": {
+        "months": 10,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 208,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1050,
+      "gameTime": {
+        "months": 11,
+        "years": 2
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 214,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1080,
+      "gameTime": {
+        "months": 0,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 220,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1110,
+      "gameTime": {
+        "months": 1,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 227,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1140,
+      "gameTime": {
+        "months": 2,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 233,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1170,
+      "gameTime": {
+        "months": 3,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 239,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1200,
+      "gameTime": {
+        "months": 4,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 245,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1230,
+      "gameTime": {
+        "months": 5,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 251,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1260,
+      "gameTime": {
+        "months": 6,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 257,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1290,
+      "gameTime": {
+        "months": 7,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 264,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1320,
+      "gameTime": {
+        "months": 8,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 270,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1350,
+      "gameTime": {
+        "months": 9,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 276,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1380,
+      "gameTime": {
+        "months": 10,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 282,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1410,
+      "gameTime": {
+        "months": 11,
+        "years": 3
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 288,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1440,
+      "gameTime": {
+        "months": 0,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 294,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1470,
+      "gameTime": {
+        "months": 1,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 301,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1500,
+      "gameTime": {
+        "months": 2,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 307,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1530,
+      "gameTime": {
+        "months": 3,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 313,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1560,
+      "gameTime": {
+        "months": 4,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 319,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1590,
+      "gameTime": {
+        "months": 5,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 325,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1620,
+      "gameTime": {
+        "months": 6,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 331,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1650,
+      "gameTime": {
+        "months": 7,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 338,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1680,
+      "gameTime": {
+        "months": 8,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 344,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1710,
+      "gameTime": {
+        "months": 9,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 350,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1740,
+      "gameTime": {
+        "months": 10,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 356,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1770,
+      "gameTime": {
+        "months": 11,
+        "years": 4
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 362,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1800,
+      "gameTime": {
+        "months": 0,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 368,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1830,
+      "gameTime": {
+        "months": 1,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 375,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1860,
+      "gameTime": {
+        "months": 2,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 381,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1890,
+      "gameTime": {
+        "months": 3,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 387,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1920,
+      "gameTime": {
+        "months": 4,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 393,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1950,
+      "gameTime": {
+        "months": 5,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 399,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 1980,
+      "gameTime": {
+        "months": 6,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 405,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2010,
+      "gameTime": {
+        "months": 7,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 412,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2040,
+      "gameTime": {
+        "months": 8,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 418,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2070,
+      "gameTime": {
+        "months": 9,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 424,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2100,
+      "gameTime": {
+        "months": 10,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 430,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2130,
+      "gameTime": {
+        "months": 11,
+        "years": 5
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 436,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2160,
+      "gameTime": {
+        "months": 0,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 442,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2190,
+      "gameTime": {
+        "months": 1,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 449,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2220,
+      "gameTime": {
+        "months": 2,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 455,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2250,
+      "gameTime": {
+        "months": 3,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 461,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2280,
+      "gameTime": {
+        "months": 4,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 467,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2310,
+      "gameTime": {
+        "months": 5,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 473,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2340,
+      "gameTime": {
+        "months": 6,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 479,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2370,
+      "gameTime": {
+        "months": 7,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 486,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2400,
+      "gameTime": {
+        "months": 8,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 492,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2430,
+      "gameTime": {
+        "months": 9,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 498,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2460,
+      "gameTime": {
+        "months": 10,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 504,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2490,
+      "gameTime": {
+        "months": 11,
+        "years": 6
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 510,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2520,
+      "gameTime": {
+        "months": 0,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 516,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2550,
+      "gameTime": {
+        "months": 1,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 523,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2580,
+      "gameTime": {
+        "months": 2,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 529,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2610,
+      "gameTime": {
+        "months": 3,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 535,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2640,
+      "gameTime": {
+        "months": 4,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 541,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2670,
+      "gameTime": {
+        "months": 5,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 547,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2700,
+      "gameTime": {
+        "months": 6,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 553,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2730,
+      "gameTime": {
+        "months": 7,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 560,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2760,
+      "gameTime": {
+        "months": 8,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 566,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2790,
+      "gameTime": {
+        "months": 9,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 572,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2820,
+      "gameTime": {
+        "months": 10,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 578,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2850,
+      "gameTime": {
+        "months": 11,
+        "years": 7
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 584,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2880,
+      "gameTime": {
+        "months": 0,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 590,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2910,
+      "gameTime": {
+        "months": 1,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 597,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2940,
+      "gameTime": {
+        "months": 2,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 603,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 2970,
+      "gameTime": {
+        "months": 3,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 609,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3000,
+      "gameTime": {
+        "months": 4,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 615,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3030,
+      "gameTime": {
+        "months": 5,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 621,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3060,
+      "gameTime": {
+        "months": 6,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 627,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3090,
+      "gameTime": {
+        "months": 7,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 634,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3120,
+      "gameTime": {
+        "months": 8,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 640,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3150,
+      "gameTime": {
+        "months": 9,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 646,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3180,
+      "gameTime": {
+        "months": 10,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 652,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3210,
+      "gameTime": {
+        "months": 11,
+        "years": 8
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 658,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3240,
+      "gameTime": {
+        "months": 0,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 664,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3270,
+      "gameTime": {
+        "months": 1,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 671,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3300,
+      "gameTime": {
+        "months": 2,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 677,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3330,
+      "gameTime": {
+        "months": 3,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 683,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3360,
+      "gameTime": {
+        "months": 4,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 689,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3390,
+      "gameTime": {
+        "months": 5,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 695,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3420,
+      "gameTime": {
+        "months": 6,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 701,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3450,
+      "gameTime": {
+        "months": 7,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 708,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3480,
+      "gameTime": {
+        "months": 8,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 714,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3510,
+      "gameTime": {
+        "months": 9,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 720,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3540,
+      "gameTime": {
+        "months": 10,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 726,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3570,
+      "gameTime": {
+        "months": 11,
+        "years": 9
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 732,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    },
+    {
+      "tick": 3600,
+      "gameTime": {
+        "months": 0,
+        "years": 10
+      },
+      "cash": 5778187.391493055,
+      "revenue": 0,
+      "profit": -120378.90398943865,
+      "opex": 0,
+      "capex": 120378.90398943865,
+      "datacenterCount": 0,
+      "totalCapacity": {
+        "vcpu": 0,
+        "gpu": 0,
+        "storage": 0
+      },
+      "marketShare": 0,
+      "utilizationPercent": 0,
+      "powerCost": 0,
+      "researchCompleted": 0,
+      "actionsQueued": 738,
+      "warnings": [
+        "Simulation error: TypeError: Cannot read properties of undefined (reading 'monthlyBudget')"
+      ]
+    }
+  ]
+}
